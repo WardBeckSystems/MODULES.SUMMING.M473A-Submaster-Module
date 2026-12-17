@@ -16,6 +16,8 @@ Ward-Beck Systems M473A, 1977|10. Wiki page: [M473A on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [6 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1977 - M473A - P05 - 1-1.jpg](MANUALS/1977%20-%20M473A%20-%20P05%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
